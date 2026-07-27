@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python tools/confluence_migrate/*.py:*)",
+      "Bash(python3 tools/confluence_migrate/*.py:*)",
+      "Read(//d/AI/projects/multiagent/**)",
+      "Glob(//d/AI/projects/multiagent/**)",
+      "Grep(//d/AI/projects/multiagent/**)",
+      "Write(//d/AI/projects/multiagent/tools/confluence_migrate/**)",
+      "Write(//d/AI/projects/multiagent/gitlab-wiki-output/**)",
+      "Edit(//d/AI/projects/multiagent/tools/confluence_migrate/**)"
+    ]
+  }
+}
